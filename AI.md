@@ -4,4 +4,6 @@ AI fire control can be supplanted by a player-driven fire control. If the flag "
 
 AI fire control uses the center of its target as the target position, accounting for linear velocity and with a margin of error.
 
+Player fire control uses a sphere cast to determine the target point and the same targeting selection logic as [IPC](https://github.com/PaulTres/Space).
+
 # Pathfinding
