@@ -10,5 +10,3 @@ Split into two categories:
 Used for long-range engagements.
 
 # Direct fire unguided weapons
-
-Used for short-medium range engagements.
