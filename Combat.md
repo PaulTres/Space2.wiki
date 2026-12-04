@@ -1,4 +1,5 @@
-# Guided weapons
+# Weapons
+## Guided weapons
 
 Used for long-range engagements.
 
@@ -9,4 +10,8 @@ Split into two categories:
 
 Used for long-range engagements.
 
-# Direct fire unguided weapons
+## Direct fire unguided weapons
+
+# Ships
+
+Large ships will have destructible components, ranging from weapons, to sensors to engines.
