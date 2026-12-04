@@ -1,6 +1,8 @@
 # Fire control
 
-AI fire control can be supplanted by a player-driven fire control. If the flag "Autofire" is not set, AI fire control will only fire on its own when a player fire control is not present in the local hierarchy.
+AI fire control can be supplanted by a player-driven fire control otherwise it will fire on its own, with reduced aggression/accuracy. 
+
+If the flag "Autofire" is not set, AI fire control will only fire on its own when a player fire control is not present in the local hierarchy.
 
 AI fire control uses the center of its target as the target position, accounting for linear velocity and with a margin of error.
 
